@@ -8,6 +8,7 @@ function App() {
       <h1>Xin chào thế giới!</h1>
       <p>Tôi là {myName}.</p>
       <p>Đây là ứng dụng React đầu tiên của tôi.</p>
+      <p>11111</p>
     </div>
   )
 }

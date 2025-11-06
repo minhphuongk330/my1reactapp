@@ -1,0 +1,12 @@
+function Intro3(){
+    return(
+        <div className="blog-post-intro">
+            <h2>What the best way to style your React apps?</h2>
+            <div>
+                <p>There are so many options to choose from.Here's a high-level overivew of the populer ones.</p>
+                <p className="link">Read more ...</p>
+            </div>
+        </div>
+    );
+};
+export default Intro3;
